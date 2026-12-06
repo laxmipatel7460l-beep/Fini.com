@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Patel | Web Developer, Trader &amp; Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- Top Announcement Strip -->
+  <div class="top-strip">
+    <div class="container strip-inner">
+      <span>NIKHIL PATEL • PATEL SAHAB • INDORE</span>
+      <span class="strip-divider">|</span>
+      <span>HTML • CSS • JAVASCRIPT • TRADING • GRID6 • CLASS 11TH (PCM)</span>
+    </div>
+  </div>
+
+  <!-- Top Navbar with Tabs, Buttons & Search Bar -->
+  <header class="main-header">
+    <div class="container header-grid">
+      <!-- Brand -->
+      <a href="#top" class="brand-link">
+        <span class="brand-emblem">NP</span>
+        <span class="brand-text">
+          <strong>Nikhil Patel</strong>
+          <small>PATEL SAHAB</small>
+        </span>
+      </a>
+
+      <!-- Navigation Tabs -->
+      <nav class="nav-tabs" aria-label="Primary Navigation">
+        <a href="#overview" class="nav-tab active" data-nav="overview">Overview</a>
+        <a href="#qualities" class="nav-tab" data-nav="qualities">Qualities</a>
+        <a href="#income" class="nav-tab" data-nav="income">Income</a>
+        <a href="#playbook" class="nav-tab" data-nav="playbook">Playbook</a>
+        <a href="#milestones" class="nav-tab" data-nav="milestones">Journey</a>
+      </nav>
+
+      <!-- Live Search Bar -->
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="portfolioSearch"
+          class="search-input"
+          placeholder="Search skills, trading, ₹15,000, Grid6..."
+          aria-label="Search portfolio sections and details"
+        />
+        <button type="button" id="clearSearchBtn" class="search-clear" title="Clear search">✕</button>
+        <div id="searchResultsBox" class="search-dropdown" hidden></div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <button type="button" class="btn-outline-sm open-bio-page">About Me ↗</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="overview" class="hero-section">
+    <div class="container hero-layout">
+      <div class="hero-copy reveal-block">
+        <div class="eyebrow-row">
+          <span class="badge-classic">CLASS 11TH (PCM)</span>
+          <span class="badge-classic">INDORE, M.P.</span>
+          <span class="badge-classic">GRID6 LEAD</span>
+        </div>
+
+        <h1 class="hero-heading">
+          Precision <em>Code</em>, Calm <em>Markets</em> &amp; Real Execution.
+        </h1>
+
+        <p class="hero-lead">
+          I’m <strong>Nikhil Patel</strong>—a front-end web developer building clean, responsive interfaces with
+          <strong>HTML, CSS &amp; JavaScript</strong>, and an active trader focused on chart discipline, timing,
+          and steady growth. Leading <strong>Grid6</strong> while balancing Class 11th PCM studies and real-world
+          business roots.
+        </p>
+
+        <div class="hero-buttons">
+          <button type="button" class="btn-primary open-bio-page">
+            Open Full "About Me" Page
+            <span>→</span>
+          </button>
+          <a href="#income" class="btn-secondary">Explore Income Tiers</a>
+          <button type="button" id="focusSearchBtn" class="btn-secondary">Quick Search</button>
+        </div>
+
+        <div class="hero-kpis">
+          <div class="kpi-box" data-searchable="HTML CSS JavaScript web development frontend coding">
+            <strong>HTML • CSS • JS</strong>
+            <span>Core Web Stack</span>
+          </div>
+          <div class="kpi-box" data-searchable="Trading market charts price action discipline">
+            <strong>Trading</strong>
+            <span>Charts &amp; Discipline</span>
+          </div>
+          <div class="kpi-box" data-searchable="Grid6 team leadership student web group">
+            <strong>Grid6</strong>
+            <span>6-Member Team Lead</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portrait Frame -->
+      <aside class="hero-aside reveal-block">
+        <div class="profile-frame">
+          <div class="frame-header">
+            <span>EDITION • 2026</span>
+            <span>PATEL SAHAB</span>
+          </div>
+
+          <div class="photo-slot">
+            <!-- Add your photo file path below, e.g. src="nikhil.jpg" -->
+            <img
+              src=""
+              alt="Nikhil Patel Portrait"
+              id="profilePhoto"
+              onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';"
+            />
+            <div id="photoFallback" class="photo-fallback">
+              <span class="initials">NP</span>
+              <p>Place your photo path in <code>src=""</code></p>
+            </div>
+          </div>
+
+          <div class="frame-info">
+            <h2>Nikhil Patel</h2>
+            <p>Web Developer &amp; Market Trader • Kampel / Pipalda, Indore</p>
+          </div>
+
+          <div class="frame-pills">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Trading</span>
+          </div>
+
+          <button type="button" class="btn-frame-open open-bio-page">
+            View Complete Profile Page ✦
+          </button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Qualities & Core Capabilities -->
+  <section id="qualities" class="section-block">
+    <div class="container">
+      <div class="section-head reveal-block">
+        <span class="section-eyebrow">CORE QUALITIES &amp; CRAFT</span>
+        <h2>What Sets My Work Apart</h2>
+        <p>Practical skills, disciplined thinking, and hands-on execution across coding, trading, and teamwork.</p>
+      </div>
+
+      <div class="cards-grid-3">
+        <article class="editorial-card reveal-block" data-searchable="HTML CSS JavaScript frontend web developer UI animations">
+          <span class="card-index">01</span>
+          <h3>HTML, CSS &amp; JavaScript</h3>
+          <p>
+            Crafting responsive layouts, refined typography, smooth transitions, and interactive JavaScript
+            functionality without bloated code.
+          </p>
+          <ul class="card-bullets">
+            <li>Semantic HTML5 &amp; Modern CSS3 Grid/Flex</li>
+            <li>Interactive DOM, Modals &amp; Search Logic</li>
+            <li>Clean, Modular &amp; Maintainable Structure</li>
+          </ul>
+        </article>
+
+        <article class="editorial-card reveal-block" data-searchable="Trading market charts trends risk control timing">
+          <span class="card-index">02</span>
+          <h3>Trading &amp; Market Sense</h3>
+          <p>
+            Reading price movement, market structure, and momentum with composure—prioritizing discipline over
+            impulsive decisions.
+          </p>
+          <ul class="card-bullets">
+            <li>Chart &amp; Trend Pattern Awareness</li>
+            <li>Patience &amp; Setup Selection</li>
+            <li>Emotional Control in Fast Moves</li>
+          </ul>
+        </article>
+
+        <article class="editorial-card reveal-block" data-searchable="Class 11 PCM Grid6 leadership kirana store Indore">
+          <span class="card-index">03</span>
+          <h3>11th PCM, Grid6 &amp; Ground Hustle</h3>
+          <p>
+            Managing Class 11th PCM studies alongside leading <strong>Grid6</strong> and learning practical
+            commerce from family &amp; market roots in Indore.
+          </p>
+          <ul class="card-bullets">
+            <li>Class 11th (Physics, Chemistry, Maths)</li>
+            <li>Grid6 Student Web Team Leadership</li>
+            <li>Real-World Commercial &amp; Farm Exposure</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pre-Set Separate Income Sections: Daily, Monthly, Yearly / Annual -->
+  <section id="income" class="section-block warm-section">
+    <div class="container">
+      <div class="section-head reveal-block">
+        <span class="section-eyebrow">PRE-CONFIGURED INCOME BREAKDOWN</span>
+        <h2>Daily, Monthly &amp; Yearly (Annual)</h2>
+        <p>Separate pre-set income cards calibrated to ₹500 daily, ₹15,000 monthly, and ₹1,80,000 yearly/annual.</p>
+      </div>
+
+      <div class="income-grid-3">
+        <!-- Daily Income Card -->
+        <div class="income-card reveal-block" data-searchable="Daily income 500 per day">
+          <span class="income-label">DAILY INCOME</span>
+          <div class="income-amount" id="dailyAmount">₹500</div>
+          <p class="income-note">Daily baseline earning benchmark</p>
+          <div class="income-footer">
+            <span>Period: 1 Day</span>
+            <span>Monthly Ref: ₹15,000</span>
+          </div>
+        </div>
+
+        <!-- Monthly Income Card -->
+        <div class="income-card featured-card reveal-block" data-searchable="Monthly income 15000 per month">
+          <span class="income-badge">MONTHLY CORE</span>
+          <span class="income-label">MONTHLY INCOME</span>
+          <div class="income-amount" id="monthlyAmount">₹15,000</div>
+          <p class="income-note">Monthly income (₹500 × 30 days)</p>
+          <div class="income-footer">
+            <span>Period: 1 Month</span>
+            <span>Daily Ref: ₹500</span>
+          </div>
+        </div>
+
+        <!-- Yearly / Annual Income Card -->
+        <div class="income-card reveal-block" data-searchable="Yearly annual income 180000 per year">
+          <span class="income-label">YEARLY / ANNUAL INCOME</span>
+          <div class="income-amount" id="annualAmount">₹1,80,000</div>
+          <p class="income-note">Annual income (₹15,000 × 12 months)</p>
+          <div class="income-footer">
+            <span>Period: 12 Months</span>
+            <span>Monthly Ref: ₹15,000</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Playbook Tabs -->
+  <section id="playbook" class="section-block">
+    <div class="container">
+      <div class="section-head reveal-block">
+        <span class="section-eyebrow">STRATEGIC PLAYBOOK</span>
+        <h2>How I Approach Code, Markets &amp; Growth</h2>
+        <p>Switch tabs below to inspect how I think across development, trading, and long-term building.</p>
+      </div>
+
+      <div class="playbook-tabs reveal-block" role="tablist">
+        <button type="button" class="playbook-btn active" data-playbook="web">Web Architecture</button>
+        <button type="button" class="playbook-btn" data-playbook="trading">Trading Discipline</button>
+        <button type="button" class="playbook-btn" data-playbook="execution">Execution &amp; Grit</button>
+      </div>
+
+      <div class="playbook-panel reveal-block" id="playbookPanel">
+        <!-- Injected by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Milestones & Journey -->
+  <section id="milestones" class="section-block warm-section">
+    <div class="container">
+      <div class="section-head reveal-block">
+        <span class="section-eyebrow">MILESTONES &amp; DIRECTION</span>
+        <h2>Where I Stand &amp; Where I’m Heading</h2>
+        <p>Steady progress across academics, technical craft, team projects, and financial goals.</p>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="timeline-item reveal-block" data-searchable="Class 11 PCM academics">
+          <span class="time-tag">ACADEMICS</span>
+          <h3>Class 11th (PCM)</h3>
+          <p>Building analytical depth in Physics, Chemistry, and Mathematics while keeping creative tech skills active.</p>
+        </div>
+
+        <div class="timeline-item reveal-block" data-searchable="Grid6 team lead web development">
+          <span class="time-tag">LEADERSHIP</span>
+          <h3>Leading Grid6</h3>
+          <p>Coordinating a 6-member student web team to ship structured interfaces, portals, and digital builds.</p>
+        </div>
+
+        <div class="timeline-item reveal-block" data-searchable="Trading market analysis charts">
+          <span class="time-tag">MARKETS</span>
+          <h3>Active Trading Focus</h3>
+          <p>Sharpening chart reading, timing, and discipline in active markets with a structured approach.</p>
+        </div>
+
+        <div class="timeline-item reveal-block" data-searchable="Income 500 15000 180000 consistency">
+          <span class="time-tag">CONSISTENCY</span>
+          <h3>₹500 / ₹15,000 / ₹1,80,000</h3>
+          <p>Keeping daily, monthly, and annual targets clear as a foundation for bigger ventures ahead.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Callout to Open Full "About Me" Page -->
+  <section class="section-block">
+    <div class="container">
+      <div class="callout-banner reveal-block">
+        <div>
+          <span class="callout-kicker">DETAILED PROFILE VIEW</span>
+          <h2>Tap to Open My Complete "About Me" Page</h2>
+          <p>Everything about my qualities, skills, income breakdown, personality, and ambitions in one clean page view.</p>
+        </div>
+        <button type="button" class="btn-primary open-bio-page">
+          Open Full Profile Page ↗
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="currentYear"></span> Nikhil Patel (Patel Sahab) • HTML, CSS &amp; JavaScript</span>
+      <span>Kampel / Pipalda, Indore, M.P.</span>
+    </div>
+  </footer>
+
+  <!-- Full "About Me" Page Modal (Opens on Button Tap) -->
+  <div class="bio-modal" id="bioModal" aria-hidden="true">
+    <div class="bio-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="bioModalTitle">
+      <div class="bio-modal-head">
+        <div>
+          <span class="modal-label">COMPLETE PROFILE PAGE</span>
+          <h2 id="bioModalTitle">About Nikhil Patel</h2>
+        </div>
+        <button type="button" class="btn-close-modal" id="closeBioModalBtn">Close ✕</button>
+      </div>
+
+      <div class="bio-modal-body" id="bioModalBody">
+        <!-- Populated dynamically via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
